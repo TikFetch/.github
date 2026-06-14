@@ -4,12 +4,6 @@ TikFetch builds fast, clean tools for saving public TikTok videos, photos, and g
 
 This repository contains GitHub community files and the organization profile content for TikFetch.
 
-## Main Project
-
-The primary TikFetch application lives here:
-
-https://github.com/TikFetch/TikFetch
-
 ## Community Files
 
 Shared community documents live in the main project repository:
