@@ -2,8 +2,6 @@
 
 TikFetch builds fast, clean tools for saving public TikTok videos, photos, and galleries without watermark clutter, ads, or unnecessary steps.
 
-This repository contains GitHub community files and the organization profile content for TikFetch.
-
 ## Community Files
 
 Shared community documents live in the main project repository:
