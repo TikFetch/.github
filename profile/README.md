@@ -1,6 +1,6 @@
 # TikFetch
 
-TikFetch builds fast, clean tools for saving public TikTok videos, photos, and galleries without watermark clutter, ads, or unnecessary steps.
+TikFetch builds fast, clean tools for saving public TikTok videos, photos, galleries, and MP3 audio without watermark clutter, ads, or unnecessary steps.
 
 ## Community Files
 
